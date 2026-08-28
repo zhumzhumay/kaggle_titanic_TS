@@ -1,0 +1,20 @@
+[
+  "Pclass",
+  "Sex",
+  "Age",
+  "SibSp",
+  "Parch",
+  "Fare",
+  "LogFare",
+  "Embarked",
+  "Title",
+  "FamilySize",
+  "Deck",
+  "HasCabin",
+  "C_FirstClass",
+  "IsWoman",
+  "IsWomanOrChild",
+  "IsAloneMale",
+  "WCG_Pclass",
+  "GroupSurvival"
+]
